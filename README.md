@@ -1,5 +1,10 @@
 # installation
 
+> The code moved to the folder
+> [`installation/`](https://github.com/rails49/rails49/tree/main/installation)
+> of `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 The base a box installs before any railroad. It holds the door in front of
 everything a browser reaches on the box, the page listing what the box serves,
 the box's declaration of itself, and the install instructions.
